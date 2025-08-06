@@ -1,0 +1,10 @@
+openapi: 3.0.1
+info:
+  title: my-name-of-the-app-is-ghere
+  x-cortex-tag: my-name-of-the-app-is-ghere
+  x-cortex-git:
+    github:
+      repository: cremerica/my-name-of-the-app-is-ghere
+  x-cortex-custom-metadata:
+    cortex-template-version: 1.0
+    cortex-generated-timestamp: 2025-08-06T18:38:43.030102960
